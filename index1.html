@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Remigius Restaurant</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836")
+    center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-overlay {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* Menu Images */
+.menu-img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    padding: 20px 0;
+}
+
+footer i {
+    font-size: 20px;
+    margin: 0 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">Remibites</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+<div class="hero-overlay">
+<h1 class="display-4 fw-bold">Welcome to Remibites</h1>
+<p>Where every bite tells a story</p>
+<a href="#menu" class="btn btn-warning btn-lg">Explore Menu</a>
+</div>
+</section>
+
+<!-- ================= MENU SECTION ================= -->
+<section id="menu" class="py-5">
+<div class="container">
+<h2 class="text-center mb-5">Our Menu</h2>
+
+<div class="row g-4">
+
+<!-- Item 1 -->
+<div class="col-md-4">
+<div class="card h-100 shadow">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"
+class="card-img-top menu-img">
+<div class="card-body text-center">
+<h5 class="card-title">Classic Pizza</h5>
+<p class="card-text">Stone-baked pizza topped with fresh ingredients.</p>
+<h6 class="text-primary">#15,000</h6>
+</div>
+</div>
+</div>
+
+<!-- Item 2 -->
+<div class="col-md-4">
+<div class="card h-100 shadow">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349"
+class="card-img-top menu-img">
+<div class="card-body text-center">
+<h5 class="card-title">Gourmet Burger</h5>
+<p class="card-text">Juicy grilled beef burger with special sauce.</p>
+<h6 class="text-primary">#12,000</h6>
+</div>
+</div>
+</div>
+
+<!-- Item 3 -->
+<div class="col-md-4">
+<div class="card h-100 shadow">
+<img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGFzdGElMjBkaXNofGVufDB8fDB8fHww">
+<div class="card-body text-center">
+<h5 class="card-title">Pasta Delight</h5>
+<p class="card-text">Creamy pasta tossed with herbs and parmesan.</p>
+<h6 class="text-primary">#10,000</h6>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section id="about" class="py-5 bg-light">
+<div class="container">
+<div class="row align-items-center">
+
+
+
+<div class="col-md-6">
+<h2>About Us</h2>
+<p>
+Remibites is dedicated to serving delicious meals made from
+fresh ingredients and crafted with passion. Our chefs combine traditional
+recipes with modern flavors to create unforgettable dining experiences.
+Whether you're here for a casual meal or a special celebration, we make
+every visit memorable.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="py-5">
+<div class="container">
+<h2 class="text-center mb-4">Contact Us</h2>
+
+<div class="row justify-content-center">
+<div class="col-md-8">
+
+<form>
+<div class="mb-3">
+<input type="text" class="form-control" placeholder="Your Name" required>
+</div>
+
+<div class="mb-3">
+<input type="email" class="form-control" placeholder="Your Email" required>
+</div>
+
+<div class="mb-3">
+<textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+</div>
+
+<button class="btn btn-dark w-100">Send Message</button>
+</form>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center">
+<div class="container">
+<p>© 2026 Remibites. All Rights Reserved.</p>
+
+<div>
+<i class="bi bi-facebook"></i>
+<i class="bi bi-instagram"></i>
+<i class="bi bi-twitter-x"></i>
+</div>
+</div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
